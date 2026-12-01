@@ -1,0 +1,85 @@
+pair 1 conv2d-gaussian-1080p-d4 base 463.82 us 
+pair 1 conv2d-gaussian-1080p-d4 pr-shared 431.03 us 
+pair 1 conv2d-default-d4 base 465.55 us 
+pair 1 conv2d-default-d4 pr-shared 431.03 us 
+pair 1 stereo-d4 base 4310.34 us 
+pair 1 stereo-d4 pr-shared 4310.34 us 
+pair 1 edge-d4 base 192.75 us 
+pair 1 edge-d4 pr-shared 192.90 us 
+pair 1 fp16-d4 base 95.31 us 
+pair 1 fp16-d4 pr-shared 96.53 us 
+pair 1 heavy-d4-control base 284.41 us 
+pair 1 heavy-d4-control pr-shared 284.09 us 
+pair 2 conv2d-default-d4 pr-shared 431.78 us 
+pair 2 conv2d-default-d4 base 465.55 us 
+pair 2 stereo-d4 pr-shared 4310.34 us 
+pair 2 stereo-d4 base 4310.34 us 
+pair 2 edge-d4 pr-shared 192.16 us 
+pair 2 edge-d4 base 193.20 us 
+pair 2 fp16-d4 pr-shared 92.80 us 
+pair 2 fp16-d4 base 90.88 us 
+pair 2 heavy-d4-control pr-shared 283.77 us 
+pair 2 heavy-d4-control base 284.09 us 
+pair 2 conv2d-gaussian-1080p-d4 pr-shared 431.78 us 
+pair 2 conv2d-gaussian-1080p-d4 base 464.68 us 
+pair 3 stereo-d4 base 4310.34 us 
+pair 3 stereo-d4 pr-shared 4310.34 us 
+pair 3 edge-d4 base 192.90 us 
+pair 3 edge-d4 pr-shared 193.50 us 
+pair 3 fp16-d4 base 93.91 us 
+pair 3 fp16-d4 pr-shared 91.14 us 
+pair 3 heavy-d4-control base 283.45 us 
+pair 3 heavy-d4-control pr-shared 283.77 us 
+pair 3 conv2d-gaussian-1080p-d4 base 466.42 us 
+pair 3 conv2d-gaussian-1080p-d4 pr-shared 431.03 us 
+pair 3 conv2d-default-d4 base 464.68 us 
+pair 3 conv2d-default-d4 pr-shared 431.03 us 
+pair 4 edge-d4 pr-shared 192.75 us 
+pair 4 edge-d4 base 193.05 us 
+pair 4 fp16-d4 pr-shared 95.02 us 
+pair 4 fp16-d4 base 93.53 us 
+pair 4 heavy-d4-control pr-shared 284.41 us 
+pair 4 heavy-d4-control base 284.74 us 
+pair 4 conv2d-gaussian-1080p-d4 pr-shared 432.53 us 
+pair 4 conv2d-gaussian-1080p-d4 base 465.55 us 
+pair 4 conv2d-default-d4 pr-shared 432.53 us 
+pair 4 conv2d-default-d4 base 467.29 us 
+pair 4 stereo-d4 pr-shared 4310.34 us 
+pair 4 stereo-d4 base 4310.34 us 
+pair 5 fp16-d4 base 98.74 us 
+pair 5 fp16-d4 pr-shared 94.84 us 
+pair 5 heavy-d4-control base 283.77 us 
+pair 5 heavy-d4-control pr-shared 284.09 us 
+pair 5 conv2d-gaussian-1080p-d4 base 464.68 us 
+pair 5 conv2d-gaussian-1080p-d4 pr-shared 431.78 us 
+pair 5 conv2d-default-d4 base 464.68 us 
+pair 5 conv2d-default-d4 pr-shared 431.78 us 
+pair 5 stereo-d4 base 4310.34 us 
+pair 5 stereo-d4 pr-shared 4310.34 us 
+pair 5 edge-d4 base 193.05 us 
+pair 5 edge-d4 pr-shared 192.75 us 
+pair 6 heavy-d4-control pr-shared 284.41 us 
+pair 6 heavy-d4-control base 284.09 us 
+pair 6 conv2d-gaussian-1080p-d4 pr-shared 431.78 us 
+pair 6 conv2d-gaussian-1080p-d4 base 464.68 us 
+pair 6 conv2d-default-d4 pr-shared 431.78 us 
+pair 6 conv2d-default-d4 base 464.68 us 
+pair 6 stereo-d4 pr-shared 4310.34 us 
+pair 6 stereo-d4 base 4310.34 us 
+pair 6 edge-d4 pr-shared 192.75 us 
+pair 6 edge-d4 base 192.46 us 
+pair 6 fp16-d4 pr-shared 88.18 us 
+pair 6 fp16-d4 base 93.95 us 
+conv2d-gaussian-1080p-d4     us_per_submit    base=    464.68 pr-shared=    431.78   -7.08%  pr-shared faster 6/6
+conv2d-gaussian-1080p-d4     gpu_us           base=    431.12 pr-shared=    398.23   -7.63%  pr-shared faster 6/6
+conv2d-default-d4            us_per_submit    base=    465.12 pr-shared=    431.78   -7.17%  pr-shared faster 6/6
+conv2d-default-d4            gpu_us           base=    431.21 pr-shared=    398.21   -7.65%  pr-shared faster 6/6
+stereo-d4                    us_per_submit    base=   4310.34 pr-shared=   4310.34   +0.00%  pr-shared faster 0/6
+stereo-d4                    gpu_us           base=   4259.57 pr-shared=   4258.22   -0.03%  pr-shared faster 4/6
+edge-d4                      us_per_submit    base=    192.98 pr-shared=    192.75   -0.12%  pr-shared faster 3/6
+edge-d4                      gpu_us           base=    168.06 pr-shared=    167.92   -0.09%  pr-shared faster 4/6
+fp16-d4                      us_per_submit    base=     93.93 pr-shared=     93.82   -0.12%  pr-shared faster 3/6
+fp16-d4                      gpu_us           base=     73.98 pr-shared=     73.96   -0.03%  pr-shared faster 3/6
+heavy-d4-control             us_per_submit    base=    284.09 pr-shared=    284.09   +0.00%  pr-shared faster 3/6
+heavy-d4-control             gpu_us           base=    252.81 pr-shared=    252.81   +0.00%  pr-shared faster 3/6
+72 processes, 0 invalid

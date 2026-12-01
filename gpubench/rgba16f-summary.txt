@@ -1,0 +1,57 @@
+pair 1 postfx-4x-1440p base 1028.81 us 
+pair 1 postfx-4x-1440p pr-rgba16f 753.01 us 
+pair 1 postfx-4x-1080p base 811.69 us 
+pair 1 postfx-4x-1080p pr-rgba16f 741.84 us 
+pair 1 postfx-1x-1440p-control base 750.75 us 
+pair 1 postfx-1x-1440p-control pr-rgba16f 753.01 us 
+pair 1 shadow-d32-depth base 686.81 us 
+pair 1 shadow-d32-depth pr-rgba16f 684.93 us 
+pair 2 postfx-4x-1080p pr-rgba16f 737.46 us 
+pair 2 postfx-4x-1080p base 816.99 us 
+pair 2 postfx-1x-1440p-control pr-rgba16f 739.64 us 
+pair 2 postfx-1x-1440p-control base 753.01 us 
+pair 2 shadow-d32-depth pr-rgba16f 686.81 us 
+pair 2 shadow-d32-depth base 684.93 us 
+pair 2 postfx-4x-1440p pr-rgba16f 753.01 us 
+pair 2 postfx-4x-1440p base 1028.81 us 
+pair 3 postfx-1x-1440p-control base 748.50 us 
+pair 3 postfx-1x-1440p-control pr-rgba16f 757.58 us 
+pair 3 shadow-d32-depth base 684.93 us 
+pair 3 shadow-d32-depth pr-rgba16f 683.06 us 
+pair 3 postfx-4x-1440p base 1016.26 us 
+pair 3 postfx-4x-1440p pr-rgba16f 746.27 us 
+pair 3 postfx-4x-1080p base 822.37 us 
+pair 3 postfx-4x-1080p pr-rgba16f 741.84 us 
+pair 4 shadow-d32-depth pr-rgba16f 684.93 us 
+pair 4 shadow-d32-depth base 684.93 us 
+pair 4 postfx-4x-1440p pr-rgba16f 744.05 us 
+pair 4 postfx-4x-1440p base 1020.41 us 
+pair 4 postfx-4x-1080p pr-rgba16f 720.46 us 
+pair 4 postfx-4x-1080p base 816.99 us 
+pair 4 postfx-1x-1440p-control pr-rgba16f 748.50 us 
+pair 4 postfx-1x-1440p-control base 746.27 us 
+pair 5 postfx-4x-1440p base 1028.81 us 
+pair 5 postfx-4x-1440p pr-rgba16f 746.27 us 
+pair 5 postfx-4x-1080p base 814.33 us 
+pair 5 postfx-4x-1080p pr-rgba16f 722.54 us 
+pair 5 postfx-1x-1440p-control base 748.50 us 
+pair 5 postfx-1x-1440p-control pr-rgba16f 744.05 us 
+pair 5 shadow-d32-depth base 683.06 us 
+pair 5 shadow-d32-depth pr-rgba16f 688.71 us 
+pair 6 postfx-4x-1080p pr-rgba16f 741.84 us 
+pair 6 postfx-4x-1080p base 822.37 us 
+pair 6 postfx-1x-1440p-control pr-rgba16f 750.75 us 
+pair 6 postfx-1x-1440p-control base 746.27 us 
+pair 6 shadow-d32-depth pr-rgba16f 684.93 us 
+pair 6 shadow-d32-depth base 686.81 us 
+pair 6 postfx-4x-1440p pr-rgba16f 744.05 us 
+pair 6 postfx-4x-1440p base 1028.81 us 
+postfx-4x-1440p              us_per_submit    base=   1028.81 pr-rgba16f=    746.27  -27.46%  pr-rgba16f faster 6/6
+postfx-4x-1440p              gpu_us           base=   1013.30 pr-rgba16f=    679.53  -32.94%  pr-rgba16f faster 6/6
+postfx-4x-1080p              us_per_submit    base=    816.99 pr-rgba16f=    739.65   -9.47%  pr-rgba16f faster 6/6
+postfx-4x-1080p              gpu_us           base=    746.28 pr-rgba16f=    592.27  -20.64%  pr-rgba16f faster 6/6
+postfx-1x-1440p-control      us_per_submit    base=    748.50 pr-rgba16f=    749.63   +0.15%  pr-rgba16f faster 2/6
+postfx-1x-1440p-control      gpu_us           base=    661.30 pr-rgba16f=    662.52   +0.18%  pr-rgba16f faster 1/6
+shadow-d32-depth             us_per_submit    base=    684.93 pr-rgba16f=    684.93   +0.00%  pr-rgba16f faster 3/6
+shadow-d32-depth             gpu_us           base=    645.71 pr-rgba16f=    647.73   +0.31%  pr-rgba16f faster 1/6
+48 processes, 0 invalid

@@ -1,0 +1,8 @@
+[
+ {"name": "conv2d-gaussian-1080p-d4", "args": ["--test", "compute.conv2d", "--depths", "4", "--param", "kind=gaussian", "--param", "res=1080p"]},
+ {"name": "conv2d-default-d4", "args": ["--test", "compute.conv2d", "--depths", "4"]},
+ {"name": "stereo-d4", "args": ["--test", "compute.stereo", "--depths", "4"]},
+ {"name": "edge-d4", "args": ["--test", "compute.edge", "--depths", "4"]},
+ {"name": "fp16-d4", "args": ["--test", "compute.fp16", "--depths", "4"]},
+ {"name": "heavy-d4-control", "args": ["--test", "compute.heavy", "--depths", "4"]}
+]

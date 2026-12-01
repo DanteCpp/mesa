@@ -1,0 +1,6 @@
+dEQP VK version vulkan-cts-1.4.6.2
+The following local patches are applied on top:
+- android: Implement headless WSI fallback using AImageReader
+- Check requirements in checkSupport, part 11 (binding_model module)
+- Use -frounding-math by default with GCC
+- Check requirements in checkSupport, part 12 (conditional_rendering module)

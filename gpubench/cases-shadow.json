@@ -1,0 +1,79 @@
+[
+ {
+  "name": "shadow-d32-depth",
+  "args": [
+   "--test",
+   "render.shadow",
+   "--depths",
+   "2",
+   "--param",
+   "fmt=d32f",
+   "--param",
+   "inst=2048",
+   "--param",
+   "mode=depth_only",
+   "--param",
+   "res=2048"
+  ]
+ },
+ {
+  "name": "shadow-d32-alpha",
+  "args": [
+   "--test",
+   "render.shadow",
+   "--depths",
+   "2",
+   "--param",
+   "fmt=d32f",
+   "--param",
+   "inst=2048",
+   "--param",
+   "mode=alpha_test",
+   "--param",
+   "res=2048"
+  ]
+ },
+ {
+  "name": "shadow-d16-depth",
+  "args": [
+   "--test",
+   "render.shadow",
+   "--depths",
+   "2",
+   "--param",
+   "fmt=d16",
+   "--param",
+   "inst=2048",
+   "--param",
+   "mode=depth_only",
+   "--param",
+   "res=2048"
+  ]
+ },
+ {
+  "name": "postfx-1x-1440p-control",
+  "args": [
+   "--test",
+   "render.postfx",
+   "--depths",
+   "2",
+   "--param",
+   "msaa=1",
+   "--param",
+   "res=1440p"
+  ]
+ },
+ {
+  "name": "conv2d-gaussian-control",
+  "args": [
+   "--test",
+   "compute.conv2d",
+   "--depths",
+   "4",
+   "--param",
+   "kind=gaussian",
+   "--param",
+   "res=1080p"
+  ]
+ }
+]

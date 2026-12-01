@@ -1,0 +1,71 @@
+pair 1 shadow-d32-depth base 684.93 us 
+pair 1 shadow-d32-depth pr-shadow 632.91 us 
+pair 1 shadow-d32-alpha base 833.33 us 
+pair 1 shadow-d32-alpha pr-shadow 762.20 us 
+pair 1 shadow-d16-depth base 551.88 us 
+pair 1 shadow-d16-depth pr-shadow 464.68 us 
+pair 1 postfx-1x-1440p-control base 753.01 us 
+pair 1 postfx-1x-1440p-control pr-shadow 764.53 us 
+pair 1 conv2d-gaussian-control base 466.42 us 
+pair 1 conv2d-gaussian-control pr-shadow 465.55 us 
+pair 2 shadow-d32-alpha pr-shadow 769.23 us 
+pair 2 shadow-d32-alpha base 827.81 us 
+pair 2 shadow-d16-depth pr-shadow 462.96 us 
+pair 2 shadow-d16-depth base 547.05 us 
+pair 2 postfx-1x-1440p-control pr-shadow 741.84 us 
+pair 2 postfx-1x-1440p-control base 771.60 us 
+pair 2 conv2d-gaussian-control pr-shadow 464.68 us 
+pair 2 conv2d-gaussian-control base 465.55 us 
+pair 2 shadow-d32-depth pr-shadow 632.91 us 
+pair 2 shadow-d32-depth base 681.20 us 
+pair 3 shadow-d16-depth base 548.25 us 
+pair 3 shadow-d16-depth pr-shadow 462.96 us 
+pair 3 postfx-1x-1440p-control base 741.84 us 
+pair 3 postfx-1x-1440p-control pr-shadow 759.88 us 
+pair 3 conv2d-gaussian-control base 465.55 us 
+pair 3 conv2d-gaussian-control pr-shadow 465.55 us 
+pair 3 shadow-d32-depth base 684.93 us 
+pair 3 shadow-d32-depth pr-shadow 629.72 us 
+pair 3 shadow-d32-alpha base 841.75 us 
+pair 3 shadow-d32-alpha pr-shadow 778.82 us 
+pair 4 postfx-1x-1440p-control pr-shadow 744.05 us 
+pair 4 postfx-1x-1440p-control base 750.75 us 
+pair 4 conv2d-gaussian-control pr-shadow 463.82 us 
+pair 4 conv2d-gaussian-control base 464.68 us 
+pair 4 shadow-d32-depth pr-shadow 634.52 us 
+pair 4 shadow-d32-depth base 684.93 us 
+pair 4 shadow-d32-alpha pr-shadow 769.23 us 
+pair 4 shadow-d32-alpha base 838.93 us 
+pair 4 shadow-d16-depth pr-shadow 466.42 us 
+pair 4 shadow-d16-depth base 549.45 us 
+pair 5 conv2d-gaussian-control base 463.82 us 
+pair 5 conv2d-gaussian-control pr-shadow 465.55 us 
+pair 5 shadow-d32-depth base 686.81 us 
+pair 5 shadow-d32-depth pr-shadow 626.57 us 
+pair 5 shadow-d32-alpha base 836.12 us 
+pair 5 shadow-d32-alpha pr-shadow 776.40 us 
+pair 5 shadow-d16-depth base 545.85 us 
+pair 5 shadow-d16-depth pr-shadow 463.82 us 
+pair 5 postfx-1x-1440p-control base 750.75 us 
+pair 5 postfx-1x-1440p-control pr-shadow 755.29 us 
+pair 6 shadow-d32-depth pr-shadow 634.52 us 
+pair 6 shadow-d32-depth base 684.93 us 
+pair 6 shadow-d32-alpha pr-shadow 769.23 us 
+pair 6 shadow-d32-alpha base 838.93 us 
+pair 6 shadow-d16-depth pr-shadow 463.82 us 
+pair 6 shadow-d16-depth base 543.48 us 
+pair 6 postfx-1x-1440p-control pr-shadow 759.88 us 
+pair 6 postfx-1x-1440p-control base 753.01 us 
+pair 6 conv2d-gaussian-control pr-shadow 466.42 us 
+pair 6 conv2d-gaussian-control base 466.42 us 
+shadow-d32-depth             us_per_submit    base=    684.93 pr-shadow=    632.91   -7.59%  pr-shadow faster 6/6
+shadow-d32-depth             gpu_us           base=    645.95 pr-shadow=    595.81   -7.76%  pr-shadow faster 6/6
+shadow-d32-alpha             us_per_submit    base=    837.52 pr-shadow=    769.23   -8.15%  pr-shadow faster 6/6
+shadow-d32-alpha             gpu_us           base=    801.48 pr-shadow=    734.59   -8.35%  pr-shadow faster 6/6
+shadow-d16-depth             us_per_submit    base=    547.65 pr-shadow=    463.82  -15.31%  pr-shadow faster 6/6
+shadow-d16-depth             gpu_us           base=    521.69 pr-shadow=    442.98  -15.09%  pr-shadow faster 6/6
+postfx-1x-1440p-control      us_per_submit    base=    751.88 pr-shadow=    757.58   +0.76%  pr-shadow faster 2/6
+postfx-1x-1440p-control      gpu_us           base=    661.93 pr-shadow=    662.99   +0.16%  pr-shadow faster 2/6
+conv2d-gaussian-control      us_per_submit    base=    465.55 pr-shadow=    465.55   +0.00%  pr-shadow faster 3/6
+conv2d-gaussian-control      gpu_us           base=    431.06 pr-shadow=    430.98   -0.02%  pr-shadow faster 3/6
+60 processes, 0 invalid

@@ -1,0 +1,8 @@
+DONE!
+
+Test run totals:
+  Passed:        3154/4128 (76.4%)
+  Failed:        0/4128 (0.0%)
+  Not supported: 974/4128 (23.6%)
+  Warnings:      0/4128 (0.0%)
+  Waived:        0/4128 (0.0%)
